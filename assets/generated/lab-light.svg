@@ -80,7 +80,7 @@
   <text x="1120" y="552" text-anchor="end" font-family="monospace" font-size="11px" font-weight="600" fill="#526B78">snapshot: 2026-12-13</text>
   <rect x="58" y="602" width="198" height="96" rx="14" fill="#EAF5F8" stroke="#0891B2" stroke-opacity=".35"/>
   <text x="76" y="628" text-anchor="start" font-family="monospace" font-size="10px" font-weight="700" fill="#526B78">PUBLIC REPOS</text>
-  <text x="76" y="670" text-anchor="start" font-family="monospace" font-size="33px" font-weight="800" fill="#0891B2">14</text>
+  <text x="76" y="670" text-anchor="start" font-family="monospace" font-size="33px" font-weight="800" fill="#0891B2">15</text>
   <circle class="pulse" cx="232" cy="650" r="5" fill="#0891B2"/>
   <rect x="290" y="602" width="198" height="96" rx="14" fill="#EAF5F8" stroke="#7C3AED" stroke-opacity=".35"/>
   <text x="308" y="628" text-anchor="start" font-family="monospace" font-size="10px" font-weight="700" fill="#526B78">FOLLOWERS</text>

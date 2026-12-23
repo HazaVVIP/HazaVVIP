@@ -3,10 +3,19 @@
   "name": "Aditya",
   "followers": 2,
   "following": 0,
-  "public_repos": 14,
+  "public_repos": 15,
   "public_gists": 0,
   "updated_at": "2026-12-13T03:14:51Z",
   "repositories": [
+    {
+      "name": "Midas",
+      "description": "public engineering artifact",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "domain": "EXPERIMENTS",
+      "updated_at": "2026-12-22T22:58:40Z"
+    },
     {
       "name": "HazaVVIP",
       "description": "Animated GitHub profile README",
